@@ -10,7 +10,7 @@
 [![Blynk](https://img.shields.io/badge/Blynk-23C48E?style=for-the-badge)](https://blynk.io/)
 [![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white)](https://nodered.org/)
 
-**8 code sketches · 9 lab experiments · 2 CA projects**, all explained in plain English.
+**8 code sketches · 9 lab experiments · 2 CA projects**.
 
 </div>
 
