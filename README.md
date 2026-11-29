@@ -220,12 +220,20 @@ More detailed fixes are inside each folder's README.
 **Vivekanand Education Society's Institute of Technology (VESIT), Chembur, Mumbai**
 Even Semester, 2025 · Guided by **Mrs. Anushree Prabhu**
 
-| 👤 Name | 🛠️ Role |
-|---------|---------|
-| **Atharva Lotankar** | Developer |
-| **Harsh Duggar** | Developer |
-| **Manaswi Kabadi** | Developer |
-| **Saniya Kadam** | Developer |
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/AtharvaLotankar11"><img src="https://github.com/AtharvaLotankar11.png?size=100" width="100" alt="Atharva Lotankar"/></a></td>
+    <td align="center"><a href="https://github.com/harshmd7"><img src="https://github.com/harshmd7.png?size=100" width="100" alt="Harsh Duggar"/></a></td>
+    <td align="center"><a href="https://github.com/Manaswi-01"><img src="https://github.com/Manaswi-01.png?size=100" width="100" alt="Manaswi Kabadi"/></a></td>
+    <td align="center"><a href="https://github.com/saniyakadam07"><img src="https://github.com/saniyakadam07.png?size=100" width="100" alt="Saniya Kadam"/></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/AtharvaLotankar11"><b>Atharva Lotankar</b></a></td>
+    <td align="center"><a href="https://github.com/harshmd7"><b>Harsh Duggar</b></a></td>
+    <td align="center"><a href="https://github.com/Manaswi-01"><b>Manaswi Kabadi</b></a></td>
+    <td align="center"><a href="https://github.com/saniyakadam07"><b>Saniya Kadam</b></a></td>
+  </tr>
+</table>
 
 </div>
 
